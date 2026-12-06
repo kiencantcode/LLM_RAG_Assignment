@@ -3,6 +3,7 @@
 !/.gitignore
 !/.gitattributes
 !/requirements.txt
+!/README.md
 !/download_models.py
 !/demo.py
 !/run_all.sh
