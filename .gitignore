@@ -1,0 +1,24 @@
+# whitelist: only the code and data needed to run
+/*
+!/.gitignore
+!/.gitattributes
+!/requirements.txt
+!/download_models.py
+!/demo.py
+!/run_all.sh
+!/Baseline.ipynb
+!/Demo.ipynb
+!/RES.xlsx
+!/Dataset/
+!/baseline/
+/baseline/*
+!/baseline/build_index.py
+!/baseline/evaluate.py
+!/improved/
+/improved/*
+!/improved/rag.py
+!/improved/coverage.py
+!/improved/coverage.csv
+!/improved/score.py
+!/improved/bootstrap.py
+__pycache__/
